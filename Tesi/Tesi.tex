@@ -453,7 +453,7 @@ Qui di seguito un esempio di una riga estratta dal dataset per Azure e VMware in
 \begin{description}
     \item[Category] app-service
     \item[Profile Applicability] Level 1
-    \item[Description] Basic Authentication Publishing Credentials provides the ability to publish---or deploy to---a function app without a centralized Identity Provider. For a more effective, capable, and secure solution for Identity, Authentication, Authorization, and Accountability, a centralized Identity Provider such as Entra ID is strongly advised.
+    \item[Description] Basic Authentication Publishing Credentials provides the ability to publish or deploy to a function app without a centralized Identity Provider. For a more effective, capable, and secure solution for Identity, Authentication, Authorization, and Accountability, a centralized Identity Provider such as Entra ID is strongly advised.
     \item[Rationale] Basic Authentication introduces an identity silo for privileged access to a resource and produces logging which may not provide a full chain of accountability. This can be exploited in numerous ways and represents a significant vulnerability and attack vector.
     \item[Impact] Disabling 'Basic Auth Publishing Credentials' will prevent the following deployment methods from working: FTP $\cdot$ FTPS $\cdot$ FTPS SCM Basic Auth Publishing Credentials $\cdot$ Local Git $\cdot$ GitHub $\cdot$ Azure Repos $\cdot$ Bitbucket $\cdot$ Visual Studio (Version 17.12 and earlier). If this recommendation cannot be implemented because one of the above listed deployment methods is necessary and cannot be adapted, compensating controls (e.g. using FTPS only and disabling only "SCM Basic Auth Publishing Credentials") are recommended to reduce potential attack surface.
 \end{description}
@@ -526,7 +526,7 @@ Foreach ($ESXHost in Get-VMHost) {
 
 \section{Requisiti e gestione del flusso}
 
-I requisiti di esecuzione sono chiaramente diversi tra i due ambienti trattati e sono i seguenti. \\
+I requisiti di esecuzione tra i due ambienti trattati sono i seguenti. \\
 Su Microsoft Azure è necessario essere in possesso di una sottoscrizione valida ai fini dell'autenticazione mediante il comando \textit{"az login"}. \\
 Per VMware invece è necessario essere in possesso delle credenziali di amministratore per potersi autenticare su un vCenter mediante il comando \textit{"Connect-VIServer"}.\\
 
@@ -895,7 +895,7 @@ Write-CheckFooter "5.9" "port group"
 \end{lstlisting}
 
 All'interno della sezione 6 \textbf{Features}, il caso rappresentativo è dato dal controllo 6.3.1 \textit{((L1) Host iSCSI client, if enabled, must employ bidirectional/mutual CHAP authentication (Automated))}. \\
-Qui deve essere verificato che sugli adapter ISCSI di ogni host sia attiva l'autenticazione CHAP bidirezionale. \\
+Qui deve essere verificato che sugli adapter iSCSI di ogni host sia attiva l'autenticazione CHAP bidirezionale. \\
 Se non viene rilevato alcun adapter, il tutto viene valutato N/A e quindi risulta rappresentativo di come il framework tratti la non applicabilità dei controlli senza valutare come conforme o non conforme. Questo evita che un controllo privo di oggetto da valutare venga valutato in automatico come conforme.\\
 
 Il seguente estratto di codice illustra come viene stabilito lo stato di non applicabilità. In questo caso, se non è presente alcun adapter iSCSI, si registra lo stato \texttt{N/A} con nessun oggetto valutato.\\
