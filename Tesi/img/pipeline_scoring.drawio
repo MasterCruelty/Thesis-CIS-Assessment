@@ -4,40 +4,40 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="c3" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#fff8dc;strokeColor=#333333;strokeWidth=2;fontSize=11.5;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="Dataset CSV&lt;br&gt;Dimensioni di effort di ogni controllo&lt;div&gt;(Si veda il capitolo 5)&lt;/div&gt;" vertex="1">
+        <mxCell id="c3" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#fff8dc;strokeColor=#333333;strokeWidth=2;fontSize=11.5;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;Dataset CSV&lt;br&gt;Dimensioni di effort di ogni controllo&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;(Si veda il capitolo 5)&lt;/font&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="104" width="336" x="16" y="104" as="geometry" />
         </mxCell>
-        <mxCell id="c4" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#fff8dc;strokeColor=#333333;strokeWidth=2;fontSize=11.5;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="$Global:CISAuditResults&lt;br&gt;stato e oggetti non conformi&lt;br&gt;di ogni controllo eseguito" vertex="1">
+        <mxCell id="c4" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#fff8dc;strokeColor=#333333;strokeWidth=2;fontSize=11.5;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;$Global:CISAuditResults&lt;br&gt;stato e oggetti non conformi&lt;br&gt;di ogni controllo eseguito&lt;/font&gt;" vertex="1">
           <mxGeometry height="112" width="336" x="16" y="288" as="geometry" />
         </mxCell>
-        <mxCell id="c5" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#fdf1dc;strokeColor=#333333;strokeWidth=2;fontSize=11.5;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="Parametri del modello di scoring&lt;div&gt;(pesi e soglie, si veda il capitolo 5)&lt;/div&gt;" vertex="1">
+        <mxCell id="c5" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#fdf1dc;strokeColor=#333333;strokeWidth=2;fontSize=11.5;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;Parametri del modello di scoring&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;(pesi e soglie, si veda il capitolo 5)&lt;/font&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="112" width="336" x="16" y="512" as="geometry" />
         </mxCell>
-        <mxCell id="c6" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f4f7fb;strokeColor=#4a6fa5;strokeWidth=2;fontSize=12;fontColor=#4a6fa5;fontStyle=1;align=left;verticalAlign=top;dashed=1;dashPattern=8 6;spacingLeft=10;spacingTop=6;" value="module_scoring.ps1" vertex="1">
+        <mxCell id="c6" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#f4f7fb;strokeColor=#4a6fa5;strokeWidth=2;fontSize=12;fontColor=#4a6fa5;fontStyle=1;align=left;verticalAlign=top;dashed=1;dashPattern=8 6;spacingLeft=10;spacingTop=6;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;module_scoring.ps1&lt;/font&gt;" vertex="1">
           <mxGeometry height="656" width="400" x="416" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="c7" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4a6fa5;strokeWidth=2;fontSize=11;fontColor=#4a6fa5;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=6;" value="Per ogni controllo del dataset" vertex="1">
+        <mxCell id="c7" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#4a6fa5;strokeWidth=2;fontSize=11;fontColor=#4a6fa5;fontStyle=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=6;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Per ogni controllo del dataset&lt;/font&gt;" vertex="1">
           <mxGeometry height="304" width="352" x="440" y="112" as="geometry" />
         </mxCell>
-        <mxCell id="c8" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#efe6f7;strokeColor=#333333;strokeWidth=2;fontSize=10.8;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="1. Stato del controllo&lt;br&gt;UNKNOWN se assente dai risultati" vertex="1">
+        <mxCell id="c8" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#efe6f7;strokeColor=#333333;strokeWidth=2;fontSize=10.8;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;1. Stato del controllo&lt;br&gt;UNKNOWN se assente dai risultati&lt;/font&gt;" vertex="1">
           <mxGeometry height="80" width="304" x="464" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="c9" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#efe6f7;strokeColor=#333333;strokeWidth=2;fontSize=10.8;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="2. Effort di remediation&lt;br&gt;calcolato con i parametri" vertex="1">
+        <mxCell id="c9" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#efe6f7;strokeColor=#333333;strokeWidth=2;fontSize=10.8;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;2. Effort di remediation&lt;br&gt;calcolato con i parametri&lt;/font&gt;" vertex="1">
           <mxGeometry height="80" width="304" x="464" y="256" as="geometry" />
         </mxCell>
-        <mxCell id="c10" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#efe6f7;strokeColor=#333333;strokeWidth=2;fontSize=10.8;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="3. Fascia: BASSO, MEDIO o ALTO" vertex="1">
+        <mxCell id="c10" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#efe6f7;strokeColor=#333333;strokeWidth=2;fontSize=10.8;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;3. Fascia: BASSO, MEDIO o ALTO&lt;/font&gt;" vertex="1">
           <mxGeometry height="48" width="304" x="464" y="352" as="geometry" />
         </mxCell>
-        <mxCell id="c11" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#efe6f7;strokeColor=#333333;strokeWidth=2;fontSize=11.5;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="Elenco dei risultati&lt;br&gt;una voce per ogni controllo&lt;br&gt;del dataset" vertex="1">
+        <mxCell id="c11" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#efe6f7;strokeColor=#333333;strokeWidth=2;fontSize=11.5;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 17px;&quot;&gt;Elenco dei risultati&lt;br&gt;una voce per ogni controllo&lt;br&gt;del dataset&lt;/font&gt;" vertex="1">
           <mxGeometry height="192" width="352" x="440" y="464" as="geometry" />
         </mxCell>
-        <mxCell id="c12" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e3f0fa;strokeColor=#333333;strokeWidth=2;fontSize=11;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="Console&lt;br&gt;Elenco per categoria, riepilogo,&lt;br&gt;priorità di intervento" vertex="1">
+        <mxCell id="c12" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e3f0fa;strokeColor=#333333;strokeWidth=2;fontSize=11;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Console&lt;br&gt;Elenco per categoria, riepilogo,&lt;br&gt;priorità di intervento&lt;/font&gt;" vertex="1">
           <mxGeometry height="160" width="288" x="896" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="c13" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e3f0fa;strokeColor=#333333;strokeWidth=2;fontSize=11;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="Report CSV&lt;br&gt;una riga per controllo" vertex="1">
+        <mxCell id="c13" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e3f0fa;strokeColor=#333333;strokeWidth=2;fontSize=11;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Report CSV&lt;br&gt;una riga per controllo&lt;/font&gt;" vertex="1">
           <mxGeometry height="112" width="288" x="896" y="336" as="geometry" />
         </mxCell>
-        <mxCell id="c14" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e3f0fa;strokeColor=#333333;strokeWidth=2;fontSize=11;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="Riepilogo CSV&lt;br&gt;una riga con i totali" vertex="1">
+        <mxCell id="c14" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#e3f0fa;strokeColor=#333333;strokeWidth=2;fontSize=11;fontColor=#000000;fontStyle=0;align=center;verticalAlign=middle;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Riepilogo CSV&lt;br&gt;una riga con i totali&lt;/font&gt;" vertex="1">
           <mxGeometry height="112" width="288" x="896" y="528" as="geometry" />
         </mxCell>
         <mxCell id="c15" edge="1" parent="1" style="endArrow=block;endFill=1;html=1;strokeColor=#333333;strokeWidth=2;">
