@@ -17,11 +17,11 @@
 [CmdletBinding(PositionalBinding=$false)]
 param(
     [switch]$AuditOnly,
-    [double]$Wc = 0.30,
-    [double]$Wd = 0.40,
+    [double]$Wc = 0.40,
+    [double]$Wd = 0.30,
     [double]$Wr = 0.30,
     [double]$Alpha   = 0.35,
-    [double]$Beta    = 0.65,
+    [double]$Beta    = 0.70,
     [string]$CsvPath = "",
     [string]$OutputDir = "", 
     [switch]$ExportLog
